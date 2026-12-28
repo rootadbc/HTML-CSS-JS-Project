@@ -3,9 +3,7 @@
 A simple restaurant website built with HTML, CSS, and JavaScript.  
 The Home, Menu, and Contact pages are rendered dynamically using JavaScript modules and Webpack.
 
-## Live Demo
-
-[Live Demo:](https://rootadbc.github.io/HTML-CSS-JS-Project/)
+**[Live Demo:](https://rootadbc.github.io/HTML-CSS-JS-Project/)**
 
 ## Features
 
