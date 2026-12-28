@@ -5,7 +5,7 @@ The Home, Menu, and Contact pages are rendered dynamically using JavaScript modu
 
 ## Live Demo
 
-https://rootadbc.github.io/HTML-CSS-JS-Project/
+[Live Demo:](https://rootadbc.github.io/HTML-CSS-JS-Project/)
 
 ## Features
 
